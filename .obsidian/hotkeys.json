@@ -1,0 +1,34 @@
+{
+  "app:toggle-left-sidebar": [
+    {
+      "modifiers": ["Mod"],
+      "key": "B"
+    }
+  ],
+  "editor:toggle-bold": [],
+  "app:toggle-right-sidebar": [
+    {
+      "modifiers": ["Mod"],
+      "key": "R"
+    }
+  ],
+  "file-explorer:open": [
+    {
+      "modifiers": ["Mod"],
+      "key": "E"
+    }
+  ],
+  "markdown:toggle-preview": [],
+  "notebook-navigator:open": [
+    {
+      "modifiers": ["Alt"],
+      "key": "E"
+    }
+  ],
+  "obsidian-git:push": [
+    {
+      "modifiers": ["Alt"],
+      "key": "D"
+    }
+  ]
+}

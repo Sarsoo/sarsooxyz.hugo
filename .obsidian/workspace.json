@@ -4,17 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "c3886af3c1ba9a05",
+        "id": "eae1825c76884077",
         "type": "tabs",
         "children": [
           {
-            "id": "b38f6acf8717ee34",
+            "id": "ddf160acb40cd147",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "content/posts/infra-2026/index.md",
+                "bFile": "content/posts/infra-2026/index.md",
+                "aRef": "HEAD",
+                "bRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: index  (Index)"
             }
           }
         ]
@@ -37,7 +42,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -69,12 +76,22 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "301d09afb8e566ae",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 233.5
+    "width": 320.2109375
   },
   "right": {
     "id": "b3ed33eb51ad78b6",
@@ -83,7 +100,6 @@
       {
         "id": "1fc5ff0bb8a252ef",
         "type": "tabs",
-        "dimension": 46.011816838995564,
         "children": [
           {
             "id": "0d7693a22e74eab5",
@@ -144,17 +160,9 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          }
-        ],
-        "currentTab": 3
-      },
-      {
-        "id": "507eaab35a5fa27a",
-        "type": "tabs",
-        "dimension": 53.988183161004436,
-        "children": [
+          },
           {
-            "id": "c92813da22b50e59",
+            "id": "9d166c1f6a7e743b",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -163,47 +171,70 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 277.5
+    "width": 311.5780029296875
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
-      "switcher:Open quick switcher": false,
+      "bases:Create new base": true,
+      "switcher:Open quick switcher": true,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
+      "templates:Insert template": true,
       "command-palette:Open command palette": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "notebook-navigator:Notebook Navigator": false
     }
   },
-  "active": "b38f6acf8717ee34",
+  "active": "ddf160acb40cd147",
   "lastOpenFiles": [
-    "content/posts/overflow/index.md",
-    "content/posts/selector-maui/index.md",
-    "content/posts/multi-region-k8s/index.md",
-    "content/posts/local-k8s/index.md",
-    "content/posts/kc/index.md",
-    "content/posts/selector-maui",
-    "content/posts/overflow",
-    "content/posts/local-k8s",
-    "content/posts/kc",
-    "content/posts/mixonomer/index.md",
-    "content/posts/multi-region-k8s",
-    "content/posts/mixonomer-infra/index.md",
-    "content/posts/selector/index.md",
-    "content/posts/holo/index.md",
     "content/posts/dnstp/index.md",
-    "content/posts/tailscale/index.md",
-    "content/posts/ros.md",
     "content/about.md",
+    "content/posts/holo/index.md",
+    "content/posts/local-k8s/index.md",
+    "content/posts/selector-maui/index.md",
+    "content/posts/overflow/index.md",
+    "content/posts/direct-connect/index.md",
+    "content/posts/infra-2026/index.md",
+    "content/dev-engineering/index.md",
+    "content/posts/multi-region-k8s/index.md",
+    "content/art/portrait/index.md",
+    "static/img/favicon-32x32.png",
+    "static/img/favicon-16x16.png",
+    "static/images/holo-avatar.jpg",
+    "static/images/avatar.jpg",
+    "static/images/apple-touch-icon.png",
+    "static/images/andy.png",
+    "screenshot.png",
+    "content/posts/visual-search/visual-search-coursework.pdf",
+    "content/posts/visual-search/mapSurfaceWithMax2.png",
+    "content/posts/visual-search/mapSurfaceWithMax.png",
+    "content/posts/visual-search/map-line.png",
+    "content/posts/nano-cw/nanotech-coursework.pdf",
+    "content/posts/mddp/report-extra.pdf",
+    "content/posts/markov/report.pdf",
+    "content/posts/lpss/final-report.pdf",
+    "content/posts/iot/report.pdf",
+    "content/posts/ev-scheduler/group-cloud-report.pdf",
+    "themes/hugo-coder/layouts/_partials/toc.html",
+    "themes/hugo-coder/layouts/_partials/home/sections.html",
+    "themes/hugo-coder/layouts/_partials/analytics/counterdev.html",
+    "themes/hugo-coder/docs/analytics/counterdev.md",
+    "content/posts/selector/index.md",
+    "content/posts/infra/index.md",
+    "content/posts/infra-2025/index.md",
+    "content/posts/tailscale/index.md",
+    "content/posts/draught/index.md",
+    "Untitled.canvas",
+    "content/posts/kc/index.md",
+    "content/posts/mixonomer/index.md",
+    "content/posts/mixonomer-infra/index.md",
+    "content/posts/ros.md",
     "content/art/_index.md",
     "tags/ansible.md",
-    "tags",
     "content/posts/hugo/index.md"
   ]
 }
